@@ -14,7 +14,7 @@ title: "Service"
 
 ## Professional Organizations
 
-- Standards and Test Use Committee (Member) (2026-2029), National Council on Measurement in Education (NCME) ([link](https://www.ncme.org/community/ncme-committees/standard-test-use))
+- Standards and Test Use Committee (Member) (2026-2030), National Council on Measurement in Education (NCME) ([link](https://www.ncme.org/community/ncme-committees/standard-test-use))
 - Standards and Test Use Committee (Student representative) (2024-2026), National Council on Measurement in Education (NCME) ([link](https://www.ncme.org/community/ncme-committees/standard-test-use))
 
 ## Ad Hoc Review
@@ -24,6 +24,7 @@ Parentheses indicate multiple reviews at a journal.
 ### Journals
 
 - Journal of Research on Educational Effectiveness (4)
+- Applied Measurement in Education (3)
 - Behavior Research Methods (3)
 - Journal of Educational Measurement (3)
 - Psychometrika (3)
@@ -31,7 +32,6 @@ Parentheses indicate multiple reviews at a journal.
 - British Journal of Mathematical and Statistical Psychology (2)
 - BMC Psychology (2)
 - Methods in Psychology (2)
-- Applied Measurement in Education (2)
 - AERA Open
 - Psychological Methods
 - American Psychologist

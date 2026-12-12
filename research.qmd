@@ -36,7 +36,7 @@ Notational conventions:
 - **Gilbert, J. B.**, Domingue, B. W., and Kim, J. S. (2026). Estimating causal effects on psychological networks using item response theory. *Psychological Methods, 31*(1), 110-135. [doi](https://doi.org/10.1037/met0000764), [code](https://doi.org/10.7910/DVN/CVO9EZ)
 - **Gilbert, J. B.**, Soland, J. G., and Domingue, B. W. (2026). The sensitivity of value-added estimates to test scoring decisions. *Educational Measurement: Issues and Practice, 45*(1). [doi](http://dx.doi.org/10.1111/emip.70011), [code](https://doi.org/10.7910/DVN/AJDUN2), [policy brief](https://scholars.org/contribution/how-test-scoring-decisions-affect-school)
 - **Gilbert, J. B.**, and Miratrix, L. W. (2026). Multilevel metamodels: Enhancing inference, interpretability, and generalizability in Monte Carlo simulation studies. *Multivariate Behavioral Research, 61*(2), 287-310. [doi](https://doi.org/10.1080/00273171.2025.2586631), [code](https://researchbox.org/2429)
-- **Gilbert, J. B.**, Himmelsbach, Z., Miratrix, L. W., Ho, A. D., and Domingue, B. W. (2025). Item-level heterogeneity in value added models: Implications for reliability, cross-study comparability, and effect sizes. *Journal of Educational and Behavioral Statistics*. [doi](https://journals.sagepub.com/doi/10.3102/10769986251393339), [code](https://doi.org/10.7910/DVN/89YITQ)
+- **Gilbert, J. B.**, Himmelsbach, Z., Miratrix, L. W., Ho, A. D., and Domingue, B. W. (2026). Item-level heterogeneity in value added models: Implications for reliability, cross-study comparability, and effect sizes. *Journal of Educational and Behavioral Statistics, 51*(6), 1235-1274. [doi](https://journals.sagepub.com/doi/10.3102/10769986251393339), [code](https://doi.org/10.7910/DVN/89YITQ)
 - **Gilbert, J. B.**, Himmelsbach, Z., Soland, J., Joshi, M., and Domingue, B. W. (2025). Estimating heterogeneous treatment effects with item-level outcome data: Insights from item response theory. *Journal of Policy Analysis and Management, 44*(4), 1417-1449. [doi](https://doi.org/10.1002/pam.70025), [code](https://doi.org/10.7910/DVN/C4TJCA)
 - **Gilbert, J. B.** (2025). Estimating treatment effects with the explanatory item response model. *Journal of Research on Educational Effectiveness, 18*(1), 166-184. [doi](https://www.tandfonline.com/doi/pdf/10.1080/19345747.2023.2287601), [code](https://researchbox.org/797)
 - **Gilbert, J. B.** (2025). How measurement affects causal inference: Attenuation bias is (usually) more important than outcome scoring weights. *Methodology, 21*(2), 91-122. [doi](https://doi.org/10.5964/meth.15773), [code](https://researchbox.org/2289)
@@ -50,7 +50,7 @@ Notational conventions:
 #### Co-authored (Education/Quantitative Methods)
 
 - Veltri, G. A.\*, and **Gilbert, J. B.**\* (Accepted). How sensitive are RCT results to data preprocessing? Disentangling real from apparent variability across 106 outcomes. *Advances in Methods and Practices in Psychological Science*. [doi](https://doi.org/10.31222/osf.io/kbgc2_v2), [code](https://osf.io/7j5du/overview)
-- Halpin, P. F., and **Gilbert, J. B.** (Accepted). Testing whether reported treatment effects are unduly influenced by item-level heterogeneity. *Journal of Research on Educational Effectiveness*. [doi](https://osf.io/preprints/psyarxiv/9ru45_v1)
+- Halpin, P. F., and **Gilbert, J. B.** (2026). Testing whether reported treatment effects are unduly influenced by item-level heterogeneity. *Journal of Research on Educational Effectiveness*. [doi](https://www.tandfonline.com/doi/full/10.1080/19345747.2026.2758596), [code](https://osf.io/bf9nx/overview)
 - Soland, J., and **Gilbert, J. B.** (2026). Does socially desirable responding increase after an intervention? Implications for estimating treatment effects. *Journal of Experimental Education*. [doi](https://doi.org/10.1080/00220973.2026.2730118)
 - Nalbandyan, R., **Gilbert, J. B.**, Franco, V. R., and Domingue, B. W. (2026). Signposts on the path from nominal to ordinal scales: Moving from a discrete to a continuous view. *Educational and Psychological Measurement*. [doi](https://journals.sagepub.com/doi/10.1177/00131644261440556), [code](https://github.com/rn2407stanford/Category_Order)
 - Domingue, B. W., Braginsky, M., Caffrey-Maffei, L. A., **Gilbert, J. B.** ... and Frank, M. C. (2025). An introduction to the Item Response Warehouse (IRW): A resource for enhancing data usage in psychometrics. *Behavior Research Methods, 57*, 276. [doi](https://doi.org/10.3758/s13428-025-02796-y)
@@ -64,7 +64,7 @@ Notational conventions:
 #### Co-authored (Applied Biostatistics)
 
 - Whitcomb, N., **Gilbert, J. B.**, Ross, C., Kearney, W., Lorch, A., and Lee, H. J. (2026). Comparative surgical outcomes and predictors of surgical intervention in recurrent corneal erosion: An IRIS Registry study. *Cornea*. [doi](https://www.ovid.com/jnls/corneajrnl/abstract/10.1097/ico.0000000000004338~surgical-management-patterns-and-outcomes-in-recurrent?redirectionsource=fulltextview)
-- Ashourizadeh, A.\*, **Gilbert, J. B.**\* ... and Armstrong, G. W. (2026). Impact of cataract surgery on the risk of conversion from dry to neovascular age-related macular degeneration in the IRIS Registry. *Ophthalmology*. [doi](https://www.aaojournal.org/article/S0161-6420(26)00420-3/abstract)
+- Ashourizadeh, A.\*, **Gilbert, J. B.**\* ... and Armstrong, G. W. (2026). Impact of cataract surgery on the risk of conversion from dry to neovascular age-related macular degeneration in the IRIS Registry. *Ophthalmology, 133*(12), 1409-1417. [doi](https://doi.org/10.1016/j.ophtha.2026.06.016)
 - Berkowitz, S. T., **Gilbert, J. B.**, ... and Finn, A. P. (2026). Characterization of intravitreal anti-VEGF injection transitions across bevacizumab, biosimilar, and branded medications: IRIS (Intelligent Research in Sight) Registry study. *Journal of VitreoRetinal Diseases*. [doi](https://doi.org/10.1177/24741264261455206)
 - Armstrong-Carter, E., **Gilbert, J. B.**, Silfverskiold, T., Clark, L. E., and Templin, T. (2026). Adolescents provide approximately \$15 billion worth of informal family caregiving services to the United States economy. *Children and Youth Services Review, 188*. [doi](https://doi.org/10.1016/j.childyouth.2026.109121), [code](https://researchbox.org/2759)
 - Ghauri, S., Ross, C., **Gilbert, J. B.** ... and Krzystolik, M. G. (2026). Timing and determinants of post-injection endophthalmitis after first-time anti-VEGF administration: A retrospective national study in the American Academy of Ophthalmology IRIS Registry. *Ophthalmology Retina, 10*(7), 719-725. [doi](https://doi.org/10.1016/j.oret.2026.03.015)
@@ -85,26 +85,26 @@ Notational conventions:
 
 ### Book Chapters
 
-- Cho, S-J., and **Gilbert, J. B.** (Under review). Explanatory item response models with random item parameters and their applications. *Advances in item response theory models and their applications*. Springer.
+- Cho, S-J., and **Gilbert, J. B.** (Under revision). Explanatory item response models with random item parameters and their applications. *Advances in item response theory models and their applications*. Springer. [code](https://zenodo.org/records/25016296)
 - Scripp, L., and **Gilbert, J.** (2019). Human development through music. In L. Scripp and B. Kaufman (Eds.), *Music learning as youth development* (pp. 8-39). Routledge. [link](https://www.routledge.com/Music-Learning-as-Youth-Development/Kaufman-Scripp/p/book/9781138347700)
 
 ### Working Papers
 
 #### Manuscripts in Revision
 
+- **Gilbert, J. B.**, Young, W. S., and Kim, J. S. (2026). Measures still matter: Replicating and extending a meta-analysis of the effects of educational apps on children's reading and math skills with six years of new data. Under revision in *Journal of Research on Educational Effectiveness*. [doi](https://edworkingpapers.com/ai26-1579)
+- **Gilbert, J. B.**\* and Himmelsbach, Z.\* (2026). Is effect fadeout worse than we think? Adjusting for correlated sampling error in meta-analyses of behavioral interventions. Under revision in *Behavior Research Methods*. [doi](https://edworkingpapers.com/ai26-1394), [code](https://doi.org/10.7910/DVN/X5QCK4)
+- Ashourizadeh, A.\*, **Gilbert, J. B.**\* ... and Armstrong, G. W. (2026). Visual outcomes of cataract surgery in patients with age-related macular degeneration. Under revision in *British Journal of Ophthalmology*.
 - Burkhauser, M. A., Kim, J. S., Mosher, D., Scherer, E., **Gilbert, J. B.**, Tvedt, J., and Grob, L. (2026). Empower the few to reach the many: An implementation strategy to support adoption, spread, and reform ownership of a first-grade content literacy program. Under revision in *Scientific Studies of Reading*.
 
 #### Manuscripts Under Review
 
 - Zhang, L., Liu, Y., Molenaar, D., **Gilbert, J. B.**, Kanopka, K., and Domingue, B. W. (2025). Realistic simulation of item difficulties. Under review in *Journal of Educational and Behavioral Statistics*. [doi](https://osf.io/preprints/psyarxiv/jbhxy_v4)
-- **Gilbert, J. B.**, Young, W. S., and Kim, J. S. (2026). Measures still matter: Replicating and extending a meta-analysis of the effects of educational apps on children's reading and math skills with six years of new data. Under review in *Journal of Research on Educational Effectiveness*. [doi](https://edworkingpapers.com/ai26-1579)
 - **Gilbert, J. B.**, Himmelsbach, Z., Nock, M. K., DeTore, N. R., and Schuster, R. M. (2026). A Spanish-language version of the Emotion Reactivity Scale: Psychometric properties, measurement invariance, and criterion validity in a large adolescent sample. Under review in *Journal of Psychopathology and Behavioral Assessment*. [doi](https://doi.org/10.31234/osf.io/fpzb9_v1)
 - Student, S. R., **Gilbert, J. B.**, and Young, W. S. (2026). Local average treatment effects on latent outcomes. Under review in *Multivariate Behavioral Research*. [doi](https://osf.io/preprints/psyarxiv/grzu3_v1)
 - **Gilbert, J. B.** (2026). Comment on Zein, R. A., and Akhtar, H. (2025). Getting started with the graded response model: An introduction and tutorial in R. Under review in *International Journal of Psychology*.
-- **Gilbert, J. B.**\* and Himmelsbach, Z.\* (2026). Why fadeout is (probably) worse than we think: Adjusting for correlated sampling error in meta-analyses of behavioral interventions. Under review in *Behavior Research Methods*. [doi](https://edworkingpapers.com/ai26-1394), [code](https://doi.org/10.7910/DVN/X5QCK4)
 - **Gilbert, J. B.**, Himmelsbach, Z., DeTore, N. R., and Schuster, R. M. (2026). Measuring psychotic experiences at scale: An item response theory analysis of the Adolescent Psychotic-like Symptom Screener (APSS). Under review in *Assessment*. [doi](https://doi.org/10.31234/osf.io/4pv75_v2)
-- Ashourizadeh, A.\*, **Gilbert, J. B.**\* ... and Armstrong, G. W. (2026). Visual outcomes of cataract surgery in patients with age-related macular degeneration. Under review in *British Journal of Ophthalmology*.
-- **Gilbert, J. B.**\*, Soland, J. G.\*, and Young, W. S. (2026). Is the replication crisis a measurement crisis? Evidence from over 100 randomized trial outcomes. Under review in *PNAS*. [doi](https://osf.io/preprints/psyarxiv/9zgj8_v1)
+- Soland, J. G.\*, **Gilbert, J. B.**\*, and Young, W. S. (2026). Is the replication crisis a measurement crisis? Evidence from over 100 randomized trial outcomes. Under review in *Psychological Bulletin*. [doi](https://osf.io/preprints/psyarxiv/9zgj8_v1)
 - Dahrouj, M., Awh, C., Bleicher, I. D., **Gilbert, J. B.** ... and Singh, R. P. (2026). Preoperative vision as a predictor of surgical outcomes for idiopathic epiretinal membranes: an IRIS Registry study. Under review in *Ophthalmology*.
 - Gilson, A., Vonsachang, H., **Gilbert, J. B.** ... and Lindsay, J. L. (2025). Rates of laser peripheral iridotomy vs. lens extraction in the treatment of angle closure glaucoma: an IRIS registry (Intelligent Research in Sight) analysis. Under review in *Ophthalmology*.
 
@@ -112,6 +112,10 @@ Notational conventions:
 
 - Nagalamadaka, P., Ross, C., **Gilbert, J. B.**, ... and Krzystoli, M. G. (2026). GLP-1 receptor agonist initiation and anti-VEGF treatment frequency in diabetic macular edema: An IRIS registry cohort study. [doi](https://www.medrxiv.org/content/10.64898/2026.08.29.26361426v1)
 - Hardy, M., **Gilbert, J. B.**, and Domingue, B. (2026). Efficient detection of bad benchmark items with novel scalability coefficients. [doi](https://arxiv.org/abs/2603.24999)
+
+### Books
+
+- **Gilbert, J. B.**\* and Young, W. S.\* (2026). Multilevel and longitudinal models: A textbook for applied researchers in education and the social sciences. [link](https://joshgilbert1994.github.io/mlm/)
 
 ### Popular Press
 

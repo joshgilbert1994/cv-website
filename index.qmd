@@ -41,7 +41,8 @@ My work integrates psychometrics and causal inference to improve how researchers
 ## Selected Accomplishments
 
 - Built a publication portfolio that currently includes **43 peer-reviewed journal publications** and **14 working papers** under revision, review, or in preparation (see [Research](research.qmd)).
-- Selected for the **Emerging Education Policy Scholars program (2027)** by the Thomas B. Fordham Institute and American Enterprise Institute ([link](https://fordhaminstitute.org/national/scholars)).
+- Selected as an **Editorial Fellow** for *Psychological Methods* (American Psychological Association, 2027).
+- Selected for the **Emerging Education Policy Scholars** program (Thomas B. Fordham Institute / American Enterprise Institute, 2027) ([link](https://fordhaminstitute.org/national/scholars)).
 - Received the **International Literacy Association Outstanding Article Award (2026)** ([link](https://www.literacyworldwide.org/get-involved/awards-recognition/awards-grants/outstanding-article-award-reading-research-quarterly)).
 - Received the **Spencer Dissertation Fellowship (2025-2026)** from the National Academy of Education.
 - Published methodological work in journals including *Behavior Research Methods*, *Journal of Educational and Behavioral Statistics*, *Psychological Methods*, and *Journal of Policy Analysis and Management*.
