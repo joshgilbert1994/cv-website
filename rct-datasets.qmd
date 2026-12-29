@@ -23,7 +23,7 @@ Publications using these data include:
 - [Gilbert (2025), *Methodology*](https://doi.org/10.5964/meth.15773)
 - [Halpin and Gilbert (2026), *Journal of Research on Educational Effectiveness*](https://doi.org/10.1080/19345747.2026.2758596)
 - [Soland and Gilbert (2026), *Journal of Experimental Education*](https://doi.org/10.1080/00220973.2026.2730118)
-- [Veltri and Gilbert (2026), preprint](https://doi.org/10.31222/osf.io/kbgc2_v1)
+- [Veltri and Gilbert (Accepted), *Advances in Methods and Practices in Psychological Science*](https://doi.org/10.31222/osf.io/kbgc2_v2)
 
 ## Citation Guidance
 
