@@ -21,8 +21,8 @@ Publications using these data include:
 - [Gilbert et al. (2025), *Journal of Educational and Behavioral Statistics*](https://journals.sagepub.com/doi/10.3102/10769986251393339)
 - [Gilbert et al. (2026), *Educational Measurement: Issues and Practice*](http://dx.doi.org/10.1111/emip.70011)
 - [Gilbert (2025), *Methodology*](https://doi.org/10.5964/meth.15773)
-- [Halpin and Gilbert (2024), preprint](https://osf.io/preprints/psyarxiv/9ru45_v1)
-- [Soland and Gilbert (2026), preprint](https://doi.org/10.31234/osf.io/ujx4n_v3)
+- [Halpin and Gilbert (2026), *Journal of Research on Educational Effectiveness*](https://doi.org/10.1080/19345747.2026.2758596)
+- [Soland and Gilbert (2026), *Journal of Experimental Education*](https://doi.org/10.1080/00220973.2026.2730118)
 - [Veltri and Gilbert (2026), preprint](https://doi.org/10.31222/osf.io/kbgc2_v1)
 
 ## Citation Guidance
